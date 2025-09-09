@@ -8,11 +8,11 @@ On platforms like Google Reviews, businesses are exposed to unpredictable “inp
 
 Negative reviews are a normal part of doing business. But when reviews are fake, irrelevant, or malicious, they pose a risk similar to a cyber exploit. They can:
 
-Undermine customer trust
+**Undermine customer trust**
 
-Damage revenue streams
+**Damage revenue streams**
 
-Lower visibility in search results
+**Lower visibility in search results**
 
 Spread misinformation about a company
 
