@@ -20,7 +20,7 @@ A 2019 report by TripAdvisor revealed that more than 2 million fake reviews were
 
 ## Introducing Reviewtracker by Loeschdienst24
 
-This is where[ Loeschdienst24’s Reviewtracker](https://www.loeschdienst24.de/reviewtracker/?utm_source=chatgpt.com) comes in. Think of it as an observability tool for your reputation. Just as developers use Prometheus or Datadog to detect anomalies in system performance, Reviewtracker continuously scans Google Reviews to identify suspicious activity.
+This is where [Loeschdienst24’s Reviewtracker](https://www.loeschdienst24.de/reviewtracker/) comes in. Think of it as an observability tool for your reputation. Just as developers use Prometheus or Datadog to detect anomalies in system performance, Reviewtracker continuously scans Google Reviews to identify suspicious activity.
 
 Key features include:
 
@@ -72,6 +72,6 @@ This holistic approach ensures that reputation management is not reactive firefi
 
 In technology, we know that monitoring is non-negotiable. The same applies to a company’s online reputation. Google Reviews are too influential to leave unprotected, and fake or malicious reviews represent a real risk to trust, revenue, and visibility.
 
-[Loeschdienst24’s Reviewtracker](https://www.loeschdienst24.de/reviewtracker/?utm_source=chatgpt.com) provides the observability layer businesses need to stay ahead of threats. By combining monitoring, anomaly detection, and compliant removal processes, it transforms review data from a liability into a manageable system.
+[Loeschdienst24’s Reviewtracker](https://www.loeschdienst24.de/reviewtracker/) provides the observability layer businesses need to stay ahead of threats. By combining monitoring, anomaly detection, and compliant removal processes, it transforms review data from a liability into a manageable system.
 
 For developers, IT leaders, and business owners alike, the message is clear: treat your reputation like your infrastructure. Monitor it, secure it, and act before problems escalate.
